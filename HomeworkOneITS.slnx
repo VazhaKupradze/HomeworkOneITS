@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="TaskEight/TaskEight.csproj" Id="4bf9fa21-fec7-420f-bbe2-01e22bc9a68e" />
+  <Project Path="TaskFive/TaskFive.csproj" />
+  <Project Path="TaskFour/TaskFour.csproj" />
+  <Project Path="TaskNine/TaskNine.csproj" Id="a9748073-fcd9-47ff-a21f-561c75c7b621" />
+  <Project Path="TaskOne/TaskOne.csproj" />
+  <Project Path="TaskSeven/TaskSeven.csproj" />
+  <Project Path="TaskSix/TaskSix.csproj" />
+  <Project Path="TaskTen/TaskTen.csproj" Id="a7fcc15a-c177-43a3-89b3-bf51da820f91" />
+  <Project Path="TaskThree/TaskThree.csproj" />
+  <Project Path="TaskTwo/TaskTwo.csproj" />
+</Solution>
